@@ -6,7 +6,8 @@ if __name__ == "__main__":
     myGraph.addEdge(0, 1)
     myGraph.addEdge(0, 2)
     myGraph.addEdge(0, 5)
-    assert 0 in myGraph.neighbors(5) # undirected graph
+    assert 0 in myGraph.neighbors(5) # undirected graph - 0 is adjacent to 5
+    assert 5 in myGraph.neighbors(0) # undirected graph - vice versa
     myGraph.addEdge(1, 2)
     myGraph.addEdge(1, 5)
     myGraph.addEdge(2, 6)
